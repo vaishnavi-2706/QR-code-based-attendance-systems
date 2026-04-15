@@ -1,0 +1,1 @@
+pip install flask flask_sqlalchemy numpy scikit-learn werkzeug
